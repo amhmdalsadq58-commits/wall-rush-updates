@@ -30,5 +30,37 @@
   "MAXSPEED900": {
     "coins": 900,
     "active": true
+  },
+  "TURBO650": {
+    "coins": 650,
+    "active": true
+  },
+  "DRIFTMASTER1100": {
+    "coins": 1100,
+    "active": true
+  },
+  "NEONPULSE800": {
+    "coins": 800,
+    "active": true
+  },
+  "TITAN2200": {
+    "coins": 2200,
+    "active": true
+  },
+  "VELOCITY1350": {
+    "coins": 1350,
+    "active": true
+  },
+  "FLASH400": {
+    "coins": 400,
+    "active": true
+  },
+  "SUPREME5000": {
+    "coins": 5000,
+    "active": true
+  },
+  "CAR4UNLOCK": {
+    "car_id": "car_04",
+    "active": true
   }
 }
