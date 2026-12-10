@@ -86,5 +86,13 @@
   "CAR5UNLOCK": {
     "car_id": "car_05",
     "active": true
+  },
+  "ULTRA10000": {
+    "coins": 10000,
+    "active": true
+  },
+  "GODLIKE20000": {
+    "coins": 20000,
+    "active": true
   }
 }
