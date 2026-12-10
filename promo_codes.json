@@ -3,16 +3,32 @@
     "car_id": "car_03",
     "active": true
   },
-  "WRSTART250": {
-    "coins": 250,
+  "RUSH350": {
+    "coins": 350,
     "active": true
   },
-  "DRIFT400": {
-    "coins": 400,
+  "APEX750": {
+    "coins": 750,
     "active": true
   },
-  "SPEEDRUN1200": {
-    "coins": 1200,
+  "BOOST500": {
+    "coins": 500,
+    "active": true
+  },
+  "OVERDRIVE1500": {
+    "coins": 1500,
+    "active": true
+  },
+  "CHAMPION3000": {
+    "coins": 3000,
+    "active": true
+  },
+  "NIGHTRUSH450": {
+    "coins": 450,
+    "active": true
+  },
+  "MAXSPEED900": {
+    "coins": 900,
     "active": true
   }
 }
