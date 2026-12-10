@@ -62,5 +62,29 @@
   "CAR4UNLOCK": {
     "car_id": "car_04",
     "active": true
+  },
+  "MEGA10000": {
+    "coins": 10000,
+    "active": true
+  },
+  "SONIC850": {
+    "coins": 850,
+    "active": true
+  },
+  "VORTEX1750": {
+    "coins": 1750,
+    "active": true
+  },
+  "HYPERNOVA6500": {
+    "coins": 6500,
+    "active": true
+  },
+  "BLITZ550": {
+    "coins": 550,
+    "active": true
+  },
+  "CAR5UNLOCK": {
+    "car_id": "car_05",
+    "active": true
   }
 }
