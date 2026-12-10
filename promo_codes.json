@@ -1,6 +1,18 @@
 {
-  "version": "1.0.6",
-  "version_code": 6,
-  "android_apk_url": "ضع_هنا_رابط_تحميل_ملف_APK_الجديد",
-  "notes": "• تحديث جديد للعبة WALL RUSH\n• إضافات وتحسينات جديدة"
+  "CAR3UNLOCK": {
+    "car_id": "car_03",
+    "active": true
+  },
+  "WRSTART250": {
+    "coins": 250,
+    "active": true
+  },
+  "DRIFT400": {
+    "coins": 400,
+    "active": true
+  },
+  "SPEEDRUN1200": {
+    "coins": 1200,
+    "active": true
+  }
 }
